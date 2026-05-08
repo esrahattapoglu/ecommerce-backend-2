@@ -54,7 +54,7 @@ public class SecurityConfig {
                 "http://localhost:5173",
                 "http://localhost:5174",
                 "https://ecommerce-project-two-kappa.vercel.app",
-                "https://ecommerce-backend-2-hu14.onrender.com"
+                "https://ecommerce-project-3mkiqmkad-esras-projects-86f0384e.vercel.app"
         ));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("*"));
